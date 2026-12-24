@@ -47,7 +47,7 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: '3.15'
 
       - name: Install PyYAML
         run: pip install pyyaml
@@ -159,7 +159,7 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: '3.15'
 
       - name: Install linting tools
         run: pip install flake8 pylint black
